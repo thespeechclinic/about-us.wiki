@@ -1,1 +1,1 @@
-![](https://thespeechclinic.ae/assets/ws/the-speech-clinic/img/logo.png)
+[![](https://thespeechclinic.ae/assets/ws/the-speech-clinic/img/logo.png)](https://thespeechclinic.ae)
