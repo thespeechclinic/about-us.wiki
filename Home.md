@@ -1,4 +1,15 @@
-# About Us
+## Autism Acceptance: Embracing Neurodiversity in Society
+
+As healthcare professionals, it is our responsibility to provide the best possible care for all individuals, regardless of their abilities or disabilities. Autism acceptance is a critical aspect of this care, as it recognizes the unique strengths and challenges of individuals on the autism spectrum and promotes inclusion and belonging in society. The Speech Clinic believe in evidence-based, neurodiversity-affirming therapy services that recognize the diverse needs and abilities of our clients. We work closely with families, educators, and other healthcare professionals to provide comprehensive care that addresses communication, socialization, and other areas of development. Our goal is to help every child achieve their full potential and be an active and valued member of society. We believe that by embracing neurodiversity, we can create a more inclusive and compassionate world that celebrates the unique gifts and perspectives of all individuals. Thank you, Dubai Health Care City, for partnering with us on this important journey towards autism acceptance and inclusion
+
+## Mission
+
+The Speech Clinic is dedicated to to nurture all children with special needs in safe, inclusive and supportive environment through education, therapeutic intervention and community acceptance.
+|Who We Are|Our Services|Why Choose Us|Positive Learning|
+|-|-|-|-|
+|We are evidence based complete early intervention centre for children with development delays and in autism spectrum disorder|Provide the best evidence-based therapy approaches provide excellent, distinctive therapy services for each child in keeping with individual needs|Transparent/open door system-parents are in During the session Highly qualified and experienced senior therapists Centre/School/Nursery based services|collaborative goal setting family-friendly approach, Supportive team culture, Very well-resourced clinic|
+
+## About Us
 
 The speech clinic was founded on the belief that each and every individual should have the opportunity to improve their independence and confidence in a caring and supportive environment. We specialize in providing evidence based early intervention program for children with developmental delay and in autism spectrum disorder. Our Therapists specialize in treating children and young adults with a variety of abilities. Our team is dedicated to providing excellent care to each client that we treat.
 
