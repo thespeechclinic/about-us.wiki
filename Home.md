@@ -1,0 +1,5 @@
+# About Us
+
+The speech clinic was founded on the belief that each and every individual should have the opportunity to improve their independence and confidence in a caring and supportive environment. We specialize in providing evidence based early intervention program for children with developmental delay and in autism spectrum disorder. Our Therapists specialize in treating children and young adults with a variety of abilities. Our team is dedicated to providing excellent care to each client that we treat.
+
+We strive to help individuals reach their maximum potential by using a variety of techniques and approaches that makes learning fun! Our treatment sessions, incorporate a variety of treatment approaches into each session to best address each individuals needs. Our therapists are encouraged to think “outside of the box” and to focus their continuing education in a wide variety of areas to best address our clients' needs.[View our profile](https://thespeechclinic.ae/res/about-us.pdf)
