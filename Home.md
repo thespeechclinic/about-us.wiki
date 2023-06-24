@@ -16,7 +16,7 @@ The speech clinic was founded on the belief that each and every individual shoul
 We strive to help individuals reach their maximum potential by using a variety of techniques and approaches that makes learning fun! Our treatment sessions, incorporate a variety of treatment approaches into each session to best address each individuals needs. Our therapists are encouraged to think “outside of the box” and to focus their continuing education in a wide variety of areas to best address our clients needs. [View our profile](https://thespeechclinic.ae/res/about-us.pdf)
 
 ## Our Services
-|![](https://thespeechclinic.ae/assets/ws/the-speech-clinic/img/speech.jpg)|![](https://thespeechclinic.ae/assets/ws/the-speech-clinic/img/occup.jpg)|![](https://thespeechclinic.ae/assets/ws/the-speech-clinic/img/physical.jpg)|
+|![](https://thespeechclinic.ae/assets/ws/the-speech-clinic/img/speech.jpg)|![](https://thespeechclinic.ae/assets/ws/the-speech-clinic/img/occup.jpg)|<img src="https://thespeechclinic.ae/assets/ws/the-speech-clinic/img/physical.jpg" width="570px">|
 |-|-|-|
 |**Speech & Language Therapy**|**Occupational Therapy**|**Physical Therapy**|
 |Our speech therapists are energetic, creative, and ready to focus on your child's individual needs. They work with children in the areas of: receptive and expressive language, articulation ...!|Our highly trained pediatric occupational therapy staff utilizes the unparalleled array of equipment within our clinics.|Physical therapists are movement experts who optimize quality of life through prescribed exercise, hands-on care, and patient education.|
