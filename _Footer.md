@@ -1,0 +1,1 @@
+powered by [The Speech Clinic Dubai](https://thespeechclinic.ae)
