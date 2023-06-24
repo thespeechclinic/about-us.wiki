@@ -1,1 +1,1 @@
-powered by [The Speech Clinic Dubai](https://thespeechclinic.ae/)
+![](https://thespeechclinic.ae/assets/ws/the-speech-clinic/img/logo.png)
